@@ -1,0 +1,81 @@
+# Dependencies
+node_modules/
+
+# Build output
+/dist/
+/dist-ssr/
+/build/
+*.crx
+
+# Environment variables
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Test and coverage output
+coverage/
+.nyc_output/
+playwright-report/
+test-results/
+.blob-report/
+
+# Cache and temporary files
+.cache/
+.vite/
+.parcel-cache/
+*.tsbuildinfo
+*.tmp
+*.temp
+.tmp/
+.temp/
+
+# Lint and tool caches
+.eslintcache
+.oxlintcache
+
+# TypeScript/Vite generated files
+vite.config.*.timestamp-*
+
+# Chrome extension signing and local secrets
+*.pem
+*.key
+
+# Operating system files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+Desktop.ini
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Archives and package artifacts
+*.zip
+*.tar
+*.gz
+
+/tools/

@@ -1,0 +1,18 @@
+[
+  {
+    "word": "algorithm",
+    "partOfSpeech": "Noun",
+    "meaning": "A step-by-step procedure...",
+    "example": "Sorting algorithms...",
+    "synonyms": ["procedure", "method"],
+    "antonyms": ["guess"]
+  },
+  {
+    "word": "network",
+    "partOfSpeech": "Noun",
+    "meaning": "A group of interconnected systems...",
+    "example": "Computer networks...",
+    "synonyms": ["system", "grid"],
+    "antonyms": []
+  }
+]
